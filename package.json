@@ -20,6 +20,6 @@
     "@rarebit-one/voidbind-web": "git+https://github.com/rarebit-one/voidbind-web.git#ca0b4d12ac2647cc416db5535d405767a2f0c4c1"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=24"
   }
 }
