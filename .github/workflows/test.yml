@@ -17,7 +17,7 @@ jobs:
 
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: '20'
+          node-version: '24'
 
       # The @rarebit-one/voidbind-web dependency is a PUBLIC git repo pinned by
       # SHA. Force anonymous HTTPS for any git URL so `npm install` clones it
